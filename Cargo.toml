@@ -1,0 +1,15 @@
+[package]
+name = "cargo-delta-version"
+version = "0.0.6"
+edition = "2024"
+authors = ["oxzidized <oxzidized@pm.me>"]
+description = "Simple tool to modify the version in the current project's `Cargo.toml` manifest file. The default is to increment the patch number by one while preserving prerelease/build metadata. One can also set an explicit version using the `--set/-s` argument. This value is validated based on the regex provided at https://semver.org."
+license = "GPL-3.0-only"
+
+[dependencies]
+anyhow = "1.0.99"
+clap = { version = "4.5.46", features = ["derive"] }
+colored = "3.0.0"
+once_cell = "1.21.3"
+regex = "1.11.2"
+toml_edit = "0.23.4"
