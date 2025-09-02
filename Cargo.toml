@@ -5,6 +5,7 @@ edition = "2024"
 authors = ["oxzidized <oxzidized@pm.me>"]
 description = "Simple tool to modify the version in the current project's `Cargo.toml` manifest file. The default is to increment the patch number by one while preserving prerelease/build metadata. One can also set an explicit version using the `--set/-s` argument. This value is validated based on the regex provided at https://semver.org."
 license = "GPL-3.0-only"
+repository = "https://codeberg.org/oxzidized/cargo-delta-version"
 
 [dependencies]
 anyhow = "1.0.99"
